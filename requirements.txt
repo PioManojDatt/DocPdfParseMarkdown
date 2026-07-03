@@ -1,0 +1,24 @@
+# Core Dependencies
+python-dotenv>=1.0.0
+
+# PDF Processing
+marker-pdf==1.6.0
+PyMuPDF==1.25.3
+pymupdf4llm==0.0.17
+pdf2docx==0.5.8
+pdfplumber==0.11.5
+
+# Document Processing
+mammoth==1.9.0
+markdownify==0.13.1
+
+# Text Processing & Utilities
+ftfy==6.3.1
+regex>=2024.0.0
+
+# Optional: Azure Integration
+# azure-storage-blob>=12.0.0
+# azure-identity>=1.0.0
+
+# Optional: Enhanced image support
+# Pillow>=10.0.0
